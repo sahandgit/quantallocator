@@ -1,0 +1,349 @@
+{
+  "selected": "robust_a",
+  "splits": {
+    "estimation_development": {
+      "equal": {
+        "days": 2767,
+        "annual_return": 0.042944981842715,
+        "annual_vol": 0.2052780740366788,
+        "sharpe_zero_rf": 0.3075073777544292,
+        "max_drawdown": -0.5433684746220997,
+        "annual_l1_turnover": 0.3239777789776936,
+        "total_cost_fraction": 0.0035573274382193574,
+        "terminal_wealth": 1.5867666268987
+      },
+      "minvar": {
+        "days": 2767,
+        "annual_return": 0.05905889416779564,
+        "annual_vol": 0.16646561230476117,
+        "sharpe_zero_rf": 0.4278872046925854,
+        "max_drawdown": -0.41653312190359726,
+        "annual_l1_turnover": 1.2500177239659909,
+        "total_cost_fraction": 0.01372539302465832,
+        "terminal_wealth": 1.8777024967351568
+      },
+      "robust_no_momentum": {
+        "days": 2767,
+        "annual_return": 0.051697847801244645,
+        "annual_vol": 0.16652608609478842,
+        "sharpe_zero_rf": 0.3859203488991086,
+        "max_drawdown": -0.42625275265808216,
+        "annual_l1_turnover": 0.916855003885993,
+        "total_cost_fraction": 0.0100672134752085,
+        "terminal_wealth": 1.7392679414053407
+      },
+      "robust_a": {
+        "days": 2767,
+        "annual_return": 0.05362619275992353,
+        "annual_vol": 0.16717458406248606,
+        "sharpe_zero_rf": 0.3960421155386386,
+        "max_drawdown": -0.4283453871314986,
+        "annual_l1_turnover": 1.3244118452488047,
+        "total_cost_fraction": 0.014542252284934295,
+        "terminal_wealth": 1.7746062766455653
+      },
+      "robust_b": {
+        "days": 2767,
+        "annual_return": 0.05072536516644677,
+        "annual_vol": 0.17154131489708674,
+        "sharpe_zero_rf": 0.3742031827220125,
+        "max_drawdown": -0.4441703481635584,
+        "annual_l1_turnover": 3.049219737096715,
+        "total_cost_fraction": 0.0334809167164548,
+        "terminal_wealth": 1.7216902039116093
+      },
+      "robust_c": {
+        "days": 2767,
+        "annual_return": 0.05211753989371304,
+        "annual_vol": 0.1723289363363956,
+        "sharpe_zero_rf": 0.3809818598966453,
+        "max_drawdown": -0.43587265775785256,
+        "annual_l1_turnover": 1.6844446928312686,
+        "total_cost_fraction": 0.018495470099460794,
+        "terminal_wealth": 1.746904187488085
+      }
+    },
+    "validation": {
+      "equal": {
+        "days": 1258,
+        "annual_return": 0.11504865045210488,
+        "annual_vol": 0.1562341410417714,
+        "sharpe_zero_rf": 0.7754467494745221,
+        "max_drawdown": -0.20196125991727398,
+        "annual_l1_turnover": 0.21219237519714698,
+        "total_cost_fraction": 0.0010592778095159165,
+        "terminal_wealth": 1.72224024802817
+      },
+      "minvar": {
+        "days": 1258,
+        "annual_return": 0.13830588468257177,
+        "annual_vol": 0.12778787120375476,
+        "sharpe_zero_rf": 1.0779575412562243,
+        "max_drawdown": -0.14277086248913784,
+        "annual_l1_turnover": 0.8600566581867015,
+        "total_cost_fraction": 0.004293457444439962,
+        "terminal_wealth": 1.9091867219208691
+      },
+      "robust_no_momentum": {
+        "days": 1258,
+        "annual_return": 0.14422399403177533,
+        "annual_vol": 0.12780387772650859,
+        "sharpe_zero_rf": 1.1184292576793218,
+        "max_drawdown": -0.1413678069983224,
+        "annual_l1_turnover": 0.2770004340173436,
+        "total_cost_fraction": 0.0013828037539437234,
+        "terminal_wealth": 1.9592546191195785
+      },
+      "robust_a": {
+        "days": 1258,
+        "annual_return": 0.13468390948797082,
+        "annual_vol": 0.12998624200784006,
+        "sharpe_zero_rf": 1.037378211403524,
+        "max_drawdown": -0.1442090956432186,
+        "annual_l1_turnover": 0.8447940619335069,
+        "total_cost_fraction": 0.004217265594890284,
+        "terminal_wealth": 1.8790527266517545
+      },
+      "robust_b": {
+        "days": 1258,
+        "annual_return": 0.13848096360841566,
+        "annual_vol": 0.1368245481620506,
+        "sharpe_zero_rf": 1.0166423153470652,
+        "max_drawdown": -0.1479298446731342,
+        "annual_l1_turnover": 2.743370643380787,
+        "total_cost_fraction": 0.013695080434019962,
+        "terminal_wealth": 1.9106530688284078
+      },
+      "robust_c": {
+        "days": 1258,
+        "annual_return": 0.13492166135518002,
+        "annual_vol": 0.1367992783717748,
+        "sharpe_zero_rf": 0.9939192648446608,
+        "max_drawdown": -0.14835181262653452,
+        "annual_l1_turnover": 1.2332410085050354,
+        "total_cost_fraction": 0.0061564174154735505,
+        "terminal_wealth": 1.881019026485777
+      }
+    },
+    "final_holdout": {
+      "equal": {
+        "days": 2514,
+        "annual_return": 0.12934668469320054,
+        "annual_vol": 0.17561701228064874,
+        "sharpe_zero_rf": 0.7810183917621921,
+        "max_drawdown": -0.36657557005675356,
+        "annual_l1_turnover": 0.3288335643822794,
+        "total_cost_fraction": 0.0032805062732422638,
+        "terminal_wealth": 3.365232081083003
+      },
+      "minvar": {
+        "days": 2514,
+        "annual_return": 0.08620754045393175,
+        "annual_vol": 0.14649876063941808,
+        "sharpe_zero_rf": 0.6380904970242333,
+        "max_drawdown": -0.3127040338459184,
+        "annual_l1_turnover": 1.198958056713908,
+        "total_cost_fraction": 0.01196103394674113,
+        "terminal_wealth": 2.2817763076603517
+      },
+      "robust_no_momentum": {
+        "days": 2514,
+        "annual_return": 0.08821553430905738,
+        "annual_vol": 0.1472508330259249,
+        "sharpe_zero_rf": 0.6481079603137405,
+        "max_drawdown": -0.3196180487270348,
+        "annual_l1_turnover": 0.5240936955170722,
+        "total_cost_fraction": 0.005228458533848887,
+        "terminal_wealth": 2.3242082959949553
+      },
+      "robust_a": {
+        "days": 2514,
+        "annual_return": 0.09295291110693271,
+        "annual_vol": 0.1488053397659207,
+        "sharpe_zero_rf": 0.6721239706802088,
+        "max_drawdown": -0.3211314061329342,
+        "annual_l1_turnover": 1.3207443268117958,
+        "total_cost_fraction": 0.013175996974622439,
+        "terminal_wealth": 2.4271433636538973
+      }
+    }
+  },
+  "stress_periods": {
+    "2020-02-19:2020-04-30": {
+      "equal": {
+        "days": 51,
+        "annual_return": -0.5585329555380718,
+        "annual_vol": 0.6742356457129556,
+        "sharpe_zero_rf": -0.8768360629776155,
+        "max_drawdown": -0.3665755700567539,
+        "annual_l1_turnover": 0.46711084653946505,
+        "total_cost_fraction": 9.453433799012982e-05,
+        "terminal_wealth": 0.8474892098968029
+      },
+      "minvar": {
+        "days": 51,
+        "annual_return": -0.4366063746773635,
+        "annual_vol": 0.606045404855063,
+        "sharpe_zero_rf": -0.6465978919375625,
+        "max_drawdown": -0.31270403384591816,
+        "annual_l1_turnover": 3.5570671208819364,
+        "total_cost_fraction": 0.0007198826316070587,
+        "terminal_wealth": 0.890367052495231
+      },
+      "robust_no_momentum": {
+        "days": 51,
+        "annual_return": -0.4506659283029627,
+        "annual_vol": 0.6141777707595155,
+        "sharpe_zero_rf": -0.6714860007566081,
+        "max_drawdown": -0.3196180487270349,
+        "annual_l1_turnover": 4.2086240466006055,
+        "total_cost_fraction": 0.0008517453427644083,
+        "terminal_wealth": 0.8858248726343185
+      },
+      "robust_a": {
+        "days": 51,
+        "annual_return": -0.4466050281584597,
+        "annual_vol": 0.6102321776188901,
+        "sharpe_zero_rf": -0.6673544938732674,
+        "max_drawdown": -0.3211314061329339,
+        "annual_l1_turnover": 4.301089738408147,
+        "total_cost_fraction": 0.0008704586375349822,
+        "terminal_wealth": 0.887146249434466
+      }
+    },
+    "2022-01-01:2022-12-31": {
+      "equal": {
+        "days": 251,
+        "annual_return": -0.12799378119601057,
+        "annual_vol": 0.22408632179264812,
+        "sharpe_zero_rf": -0.49929074469005674,
+        "max_drawdown": -0.1928113889710641,
+        "annual_l1_turnover": 0.43231614839035615,
+        "total_cost_fraction": 0.0004306006081189659,
+        "terminal_wealth": 0.8724802716550115
+      },
+      "minvar": {
+        "days": 251,
+        "annual_return": -0.058688644711665905,
+        "annual_vol": 0.1782529771323929,
+        "sharpe_zero_rf": -0.250408299282992,
+        "max_drawdown": -0.1600740228467088,
+        "annual_l1_turnover": 0.933174471955107,
+        "total_cost_fraction": 0.0009294713986536977,
+        "terminal_wealth": 0.9415373020465332
+      },
+      "robust_no_momentum": {
+        "days": 251,
+        "annual_return": -0.06028719096510371,
+        "annual_vol": 0.1790236938129438,
+        "sharpe_zero_rf": -0.2580444613855301,
+        "max_drawdown": -0.1605326234335661,
+        "annual_l1_turnover": 0.9074257433400466,
+        "total_cost_fraction": 0.0009038248475331414,
+        "terminal_wealth": 0.9399447116785334
+      },
+      "robust_a": {
+        "days": 251,
+        "annual_return": -0.022471146107915896,
+        "annual_vol": 0.1806847256276727,
+        "sharpe_zero_rf": -0.035696068114282754,
+        "max_drawdown": -0.15022214662181743,
+        "annual_l1_turnover": 1.1683288783304362,
+        "total_cost_fraction": 0.0011636926526227757,
+        "terminal_wealth": 0.9776170196027935
+      }
+    }
+  },
+  "cost_sensitivity": {
+    "0": {
+      "days": 2514,
+      "annual_return": 0.09439753696200848,
+      "annual_vol": 0.14879168892081593,
+      "sharpe_zero_rf": 0.6810516572488872,
+      "max_drawdown": -0.32094955141200343,
+      "annual_l1_turnover": 1.3207443268117958,
+      "total_cost_fraction": 0.0,
+      "terminal_wealth": 2.4593386155014203
+    },
+    "10": {
+      "days": 2514,
+      "annual_return": 0.09295291110693271,
+      "annual_vol": 0.1488053397659207,
+      "sharpe_zero_rf": 0.6721239706802088,
+      "max_drawdown": -0.3211314061329342,
+      "annual_l1_turnover": 1.3207443268117958,
+      "total_cost_fraction": 0.013175996974622439,
+      "terminal_wealth": 2.4271433636538973
+    },
+    "30": {
+      "days": 2514,
+      "annual_return": 0.09006841594107584,
+      "annual_vol": 0.1488383621024533,
+      "sharpe_zero_rf": 0.6542483634015615,
+      "max_drawdown": -0.32149511557479515,
+      "annual_l1_turnover": 1.3207443268117958,
+      "total_cost_fraction": 0.039527990923867315,
+      "terminal_wealth": 2.3639909412620392
+    },
+    "50": {
+      "days": 2514,
+      "annual_return": 0.08719025316649964,
+      "annual_vol": 0.1488790076157085,
+      "sharpe_zero_rf": 0.6363481012477817,
+      "max_drawdown": -0.3218588250166563,
+      "annual_l1_turnover": 1.3207443268117958,
+      "total_cost_fraction": 0.0658799848731122,
+      "terminal_wealth": 2.3024546470177634
+    }
+  },
+  "sharpe_difference_bootstrap": {
+    "equal": {
+      "point": -0.10889442108198322,
+      "low": -0.34229578531758853,
+      "high": 0.1391813850912877,
+      "block": 20,
+      "draws": 500
+    },
+    "minvar": {
+      "point": 0.03403347365597564,
+      "low": -0.06220752462079668,
+      "high": 0.12398758724329204,
+      "block": 20,
+      "draws": 500
+    },
+    "robust_no_momentum": {
+      "point": 0.024016010366468388,
+      "low": -0.07230427110312722,
+      "high": 0.1131593550624634,
+      "block": 20,
+      "draws": 500
+    }
+  },
+  "optimizer_fallbacks": {
+    "equal": 0,
+    "minvar": 0,
+    "robust_no_momentum": 0,
+    "robust_a": 0
+  },
+  "data": "real",
+  "provenance": {
+    "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/12_Industry_Portfolios_daily_CSV.zip",
+    "sha256": "0c26ec29d943a559afe70205947e7053ab5d97687c808dea7da5fb0958c76d08",
+    "archive_description": "This file was created using the 202610 CRSP database.",
+    "rows": 7043,
+    "assets": [
+      "NoDur",
+      "Durbl",
+      "Manuf",
+      "Enrgy",
+      "Chems",
+      "BusEq",
+      "Telcm",
+      "Utils",
+      "Shops",
+      "Hlth",
+      "Money",
+      "Other"
+    ]
+  }
+}

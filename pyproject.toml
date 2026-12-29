@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "quantallocator"
+version = "0.1.0"
+description = "Causal systematic industry portfolio research"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2", "scipy>=1.10", "matplotlib>=3.7"]
+[project.optional-dependencies]
+test = ["pytest>=7"]
+[project.scripts]
+quantallocator = "quantalloc.cli:main"
+[tool.setuptools.packages.find]
+include = ["quantalloc*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
